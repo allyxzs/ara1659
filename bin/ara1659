@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$ROOT/target/release/ara1659"
+if [ -x "$BIN" ] && [ -z "$(find "$ROOT/src" -name '*.rs' -newer "$BIN" -print -quit)" ]; then
+  exec "$BIN" "$@"
+fi
+cd "$ROOT"
+exec cargo run --release --quiet -- "$@"
