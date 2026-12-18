@@ -1,0 +1,6 @@
+target/
+__pycache__/
+node_modules/
+bin/.ara*-bin
+assets/.grafico-check.svg
+*.pyc
