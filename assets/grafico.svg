@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img">
+<rect width="760" height="420" rx="24" fill="#0b1120"/>
+<text x="36" y="52" font-family="sans-serif" font-size="28" font-weight="700" fill="#f1f5f9">ARA 1659 — Sleep Science Tracker</text>
+<text x="36" y="118" font-family="sans-serif" font-size="17" fill="#cbd5e1">Sleep duration (h)</text>
+<rect x="36" y="126" width="32.91" height="26" rx="13" fill="#f87171"/>
+<text x="80.91" y="145" font-family="sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">7.50</text>
+<text x="36" y="194" font-family="sans-serif" font-size="17" fill="#cbd5e1">90-min cycles</text>
+<rect x="36" y="202" width="21.94" height="26" rx="13" fill="#f87171"/>
+<text x="69.94" y="221" font-family="sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">5.00</text>
+<text x="36" y="270" font-family="sans-serif" font-size="17" fill="#cbd5e1">Sleep debt vs 8 h (h)</text>
+<rect x="36" y="278" width="2.19" height="26" rx="13" fill="#f87171"/>
+<text x="50.19" y="297" font-family="sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">0.50</text>
+<text x="36" y="346" font-family="sans-serif" font-size="17" fill="#cbd5e1">Score</text>
+<rect x="36" y="354" width="430.00" height="26" rx="13" fill="#f87171"/>
+<text x="478.00" y="373" font-family="sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">98.00</text>
+</svg>
